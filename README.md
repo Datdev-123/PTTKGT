@@ -365,11 +365,4 @@ Thư mục `data/marketing_datasets/` chứa các dataset thực tế mô phỏn
 
 Dự án này được phát triển cho môn học Phân tích và Thiết kế Thuật toán.
 
-## 🔗 Tài liệu tham khảo
 
-- [0/1 Knapsack Problem - Wikipedia](https://en.wikipedia.org/wiki/Knapsack_problem)
-- [Dynamic Programming - GeeksforGeeks](https://www.geeksforgeeks.org/0-1-knapsack-problem-dp-10/)
-
----
-
-**Chúc bạn sử dụng thành công! 🎉**
